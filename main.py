@@ -230,11 +230,11 @@ def _load_admin_ids() -> Tuple[int, ...]:
 
 @dataclass(frozen=True)
 class Config:
-    BOT_TOKEN: str = os.getenv("BOT_TOKEN", "8687475486:AAFAg01uewpfy1ksxB_3kUFNLz5dIpu9g-4")
+    BOT_TOKEN: str = os.getenv("BOT_TOKEN", "9211609832:AAEWJOvgeiygg0aEzupsSxPlIhF2YacPbeg")
     OWNER_ID: int = int(os.getenv("OWNER_ID", "8678341659"))
     ADMIN_IDS: Tuple[int, ...] = _load_admin_ids()
     ADMIN_USERNAME: str = os.getenv("ADMIN_USERNAME", "@CODER_LEGEND")
-    BOT_USERNAME: str = os.getenv("BOT_USERNAME", "DEMO_VIDDEO_BOT")
+    BOT_USERNAME: str = os.getenv("BOT_USERNAME", "FreeOtpZone_Rebot")
 
     # Default Firebase URL
     DEFAULT_FIREBASE: str = os.getenv(
